@@ -2,6 +2,8 @@
 
 ## maplore 0.1.0
 
+CRAN release: 2026-12-04
+
 - First release on CRAN.
 
 - [`add_view_summary()`](https://jmtocho.github.io/maplore/reference/add_view_summary.md)
