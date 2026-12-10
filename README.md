@@ -19,8 +19,7 @@ server.
 ## Installation
 
 ```r
-# install.packages("pak")
-pak::pak("JMTocho/maplore")
+install.packages("maplore")
 ```
 
 ## Example
