@@ -35,7 +35,8 @@ with no Shiny server.
 
 ``` r
 
-install.packages("maplore")
+# install.packages("pak")
+pak::pak("JMTocho/maplore")
 ```
 
 ## Example
